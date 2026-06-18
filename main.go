@@ -1,4 +1,4 @@
-package main
+package anagrams
 
 import "fmt"
 
@@ -7,9 +7,9 @@ func main() {
 	// Output: ["abba","cd"]
 	// "abba", "baba", "bbaa", "cd", "cd"
 	//"ab","bc","cb","ab","bc"
-	fmt.Println(removeAnagrams(words))
+	fmt.Println(RemoveAnagrams(words))
 }
-func removeAnagrams(words []string) []string {
+func RemoveAnagrams(words []string) []string {
 	wordmap := make(map[rune]int)
 	for i := 0; i < len(words)-1; i++ {
 		if len(words[i]) == len(words[i+1]) {
